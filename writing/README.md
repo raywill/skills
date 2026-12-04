@@ -4,7 +4,7 @@
 
 | 技能 | 适用场景 | 重点 | 入口 |
 | --- | --- | --- | --- |
-| 数字作家叶永烈 | 科学家、经济学家、投资家等人物传记 | 以具体事件、行动和选择推进叙述，解释必要背景，保留事实与不确定性 | [digital-biographer-ye-yonglie](digital-biographer-ye-yonglie/SKILL.md) |
+| 人物传记写作 | 科学家、经济学家、投资家等人物传记 | 以具体事件、行动和选择推进叙述，解释必要背景，保留事实与不确定性 | [biography-book-writing](biography-book-writing/SKILL.md) |
 | 创业类书籍写作 | 创业故事、经营案例、管理与决策章节 | 写清困境、经营机制、选择、代价与有依据的建议 | [startup-book-writing](startup-book-writing/SKILL.md) |
 | 技术类书籍写作 | 软件原理、系统设计、工程实践等技术章节 | 以连续中文论述展开工程判断与方案取舍，代码按需辅助 | [technical-book-writing](technical-book-writing/SKILL.md) |
 
@@ -14,7 +14,7 @@
 
 在 Codex 中安装后，可用以下名称调用：
 
-- `$digital-biographer-ye-yonglie`
+- `$biography-book-writing`
 - `$startup-book-writing`
 - `$technical-book-writing`
 
