@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术类书籍写作"
+  short_description: "以连续中文论述讲清软件工程问题、原理、判断与方案取舍"
+  default_prompt: "使用 $technical-book-writing，根据主题、读者和材料撰写一个以中文论述为主的技术书章节。"
